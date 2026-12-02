@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
       </div>
       <div class="cookie-modal-content">
         <div class="cookie-brand" aria-label="UEA8"><span>UEA</span><span>8</span></div>
-        <h2 id="cookie-title">COOKIES APPROVAL</h2>
+        <h2 id="cookie-title">COOKIES CONSENT</h2>
         <p>We use cookies to enhance your browsing experience, analyse website traffic, and improve our services. By clicking Accept, you agree to our use of cookies.</p>
         <div class="cookie-modal-actions">
           <button class="cookie-button cookie-button-accept" id="gn-yes" type="button">Accept Cookies</button>
