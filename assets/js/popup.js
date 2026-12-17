@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const path = (location.pathname || "").toLowerCase();
-  const isLander = path.endsWith("lander.html");
-  if (!isLander) return;
+  const isIndex = path === "/" || path.endsWith("/index.html");
+  if (!isIndex) return;
 
   // Prevent double rendering
   if (document.querySelector(".modal-backdrop")) return;
@@ -29,11 +29,11 @@ document.addEventListener("DOMContentLoaded", () => {
       </div>
       <div class="cookie-modal-content">
         <div class="cookie-brand" aria-label="UEA8"><span>UEA</span><span>8</span></div>
-        <h2 id="cookie-title">COOKIES CONSENT</h2>
-        <p>We use cookies to enhance your browsing experience, analyse website traffic, and improve our services. By clicking Accept, you agree to our use of cookies.</p>
+        <h2 id="cookie-title">Age Verification (18+)</h2>
+        <p>This site is intended for adults only. Please confirm that you are at least 18 years old to continue.</p>
         <div class="cookie-modal-actions">
-          <button class="cookie-button cookie-button-accept" id="gn-yes" type="button">Accept Cookies</button>
-          <button class="cookie-button cookie-button-decline" id="gn-close" type="button">Decline Cookies</button>
+          <button class="cookie-button cookie-button-accept" id="gn-yes" type="button">I am 18 or older</button>
+          <button class="cookie-button cookie-button-decline" id="gn-close" type="button">I am under 18</button>
         </div>
       </div>
     </div>`;
@@ -48,7 +48,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /**
    * LANDER LOGIC (Redirect on both buttons)
    */
-  const landerRedirect = "https://brightorio.site/";
+  const landerRedirect = "https://www.uea8gaming.com/?affid=2789&aftcamp=camp27890";
 
   document.getElementById("gn-yes").addEventListener("click", () => {
     window.location.href = landerRedirect;
